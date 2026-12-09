@@ -121,7 +121,6 @@ and templated writing, never above high.
 |---|---|---|
 | `lets-cook` | session | the one door: interview, route, and the short route and hotfix end to end |
 | `stage-discovery` · `stage-design` · `stage-plan` · `stage-execute` · `stage-release` · `stage-close` | session | the six stages |
-| `notion-tracker` | session, loaded by the others | optional: pulls a demand from a Notion database and keeps its page in step with the stages |
 | `weekly-retro` | session | the week's workstreams read together; the only place the pipeline and a project's standards change |
 | `standards` | session | builds a project's standards book from its repo, and applies the changes he approved; publishes the Architecture and Design System pages |
 | `draw-it-for-me` | preloaded by `artifact-builder` | explanatory pages: diagrams that build, motion, 3D, charts |

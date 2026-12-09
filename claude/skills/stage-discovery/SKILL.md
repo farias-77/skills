@@ -1,7 +1,7 @@
 ---
 name: stage-discovery
-description: Stage 1 of the pipeline. Turns a raw demand into what will be built, with nothing left to guess. He talks, you read back what you understood and what you will assume, you ask one question at a time only what is his to decide, the stories get one criterion per rule, a changed screen gets a guided mock, one review round hunts the holes, and he approves on one page. Use when /lets-cook routes a demand here, when he brings an idea or a tracker request, or to resume a discovery by its slug.
-argument-hint: "<the idea, in his words | a tracker code such as REQ-12 | workstream-slug>"
+description: Stage 1 of the pipeline. Turns a raw demand into what will be built, with nothing left to guess. He talks, you read back what you understood and what you will assume, you ask one question at a time only what is his to decide, the stories get one criterion per rule, a changed screen gets a guided mock, one review round hunts the holes, and he approves on one page. Use when /lets-cook routes a demand here, when he brings an idea, or to resume a discovery by its slug.
+argument-hint: "<the idea, in his words | workstream-slug>"
 allowed-tools: Read, Write, Edit, Glob, Grep, Agent, SendMessage, ListAgents, Workflow, AskUserQuestion, Artifact, ArtifactComments, PushNotification, Skill, Bash(node *), Bash(git *), Bash(mkdir *), Bash(ls *), Bash(cp *), Bash(rm *), Bash(date *), Bash(realpath *), Bash(gitleaks *), Bash(make gitleaks *)
 ---
 
@@ -42,7 +42,7 @@ The stage is done when every line holds:
 
 | Stop | Who (model, effort) | Produces |
 |---|---|---|
-| 0 door | you (Fable 5.2, medium) | the folder, `.state.md`, the size, the tracker row |
+| 0 door | you (Fable 5.2, medium) | the folder, `.state.md`, the size |
 | 1 he talks | him; `discovery-scout` (Haiku 5.5, high) × N in the background | `notes.md` (Said), `discovery/recon/*.md` |
 | 2 readback | you | one message; the notes' Assumptions |
 | 3 interview | you and him | the notes' Decisions, Rules, Journeys, every turn |
@@ -103,13 +103,12 @@ install command from the header.
 1. **The kit.** `realpath ${CLAUDE_SKILL_DIR}/../..`; write it in
    `.state.md` as `kit:` and give agents absolute paths.
 2. **The house Open.** Read `<kit>/../CLAUDE.md` and run its Open:
-   the pulls, who else is working, the designs root, the tracker.
+   the pulls, who else is working, the designs root.
    A designs root that is not a git repository: tell him in one line
    and go on; nothing in this stage needs git but the commit at the
    close.
 3. **An existing slug** resumes (last section). Otherwise:
-4. **The demand.** His sentence, or the tracker request pulled by
-   `notion-tracker pull <code>`. Ask now only what would throw the
+4. **The demand.** His sentence. Ask now only what would throw the
    whole stage away if guessed wrong (which product or repo, when
    more than one fits); usually nothing.
 5. **The size**, by the table above, from the request alone.
@@ -213,7 +212,7 @@ written, one at a time, before he is shown the screen.
 By [references/gate.md](references/gate.md): nothing of his is open,
 `check --gate` passes, the page is rebuilt and published, the gate
 template ends the turn. His yes in his own words → `freeze`, the
-rulings, the tracker, the cleanup, the commit, and the approved
+rulings, the cleanup, the commit, and the approved
 template with the next play on his clipboard and printed:
 
 ```
