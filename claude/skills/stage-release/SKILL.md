@@ -159,8 +159,7 @@ the evidence in one line, the options with yours first.
 
 ## 5 · The report and the close
 
-1. **Trace and numbers.** With a `tracker:` line in `.state.md`,
-   `notion-tracker released <tag>` (or `stopped <why>`). `trace.md`
+1. **Trace and numbers.** `trace.md`
    complete; `node <kit>/scripts/telemetry.mjs <slug> --stage release
    --ws <workstream> --out -`.
 2. **The report**, as `<kit>/../docs/stage-report.md` describes. The

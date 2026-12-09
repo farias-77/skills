@@ -140,7 +140,7 @@ dir <workstream>` (a finding stops the publish), and publish labelled
 ## 3 · Deliver
 
 `.state.md` → `stage: closed`; your line in `_coordination.md`:
-closed; with a `tracker:` line, `notion-tracker done`. Commit the
+closed. Commit the
 workstream folder. From here the folder is history: what must last
 lives in the feature maps and the standards.
 

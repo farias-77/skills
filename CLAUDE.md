@@ -52,12 +52,9 @@ row. (3) **The designs root**: no
 anywhere; stop and propose exactly `designs-root: ../designs` for the
 project's `CLAUDE.md`. (4) The
 stage's `/goal`, filled in, in one code block for him to paste
-(discovery, a conversation, has none). (5) **The tracker**: when
-`.state.md` has a `tracker:` line, load `notion-tracker` with
-`open <stage>`.
+(discovery, a conversation, has none).
 
-**Close.** The stage's report is finished and published first (below);
-with a `tracker:` line, `notion-tracker close <stage> <report-url>`.
+**Close.** The stage's report is finished and published first (below).
 Then one message: the link, what the stage produced in one table, what
 was decided in his place, and the next play:
 
